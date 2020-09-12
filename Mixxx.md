@@ -2,9 +2,9 @@
 --
 Mixxx is a free and open-source DJ software.
 
-[[Wiki Home|Home]]  
+[[Wiki Home|https://github.com/mixxxdj/mixxx/wiki/Home]]  
 [Website](https://mixxx.org)  
-[[GSoC 2020|GSOC#2020]]
+[[GSoC 2020|https://github.com/mixxxdj/mixxx/wiki/GSOC#2020]]
 
 Users
 -----
